@@ -973,3 +973,126 @@ body {
   }
   .reveal { opacity: 1; transform: none; }
 }
+
+/* === PHONE FIXES === */
+@media (max-width: 760px) {
+  /* Elak horizontal scroll due to marquee / pills */
+  html, body {
+    overflow-x: hidden;
+  }
+
+  /* Navbar lebih kemas dengan logo */
+  .nav-inner {
+    height: 64px;
+  }
+  .brand {
+    font-size: 1.05rem;
+  }
+  .brand-logo {
+    width: 32px;
+    height: 32px;
+  }
+
+  /* Mobile menu jangan terpotong */
+  .nav-links {
+    top: 64px;
+    max-height: calc(100vh - 64px);
+    overflow-y: auto;
+  }
+
+  /* Hero top (logo + badge) susun elok */
+  .hero-top {
+    gap: 10px;
+    margin-bottom: 20px;
+  }
+  .hero-logo {
+    width: 48px;
+    height: 48px;
+  }
+  .hero-badge {
+    font-size: 0.68rem;
+    padding: 6px 12px;
+  }
+
+  /* Hero padding & tajuk */
+  .hero {
+    padding: 96px 0 0;
+    min-height: auto;
+  }
+  .hero-inner {
+    padding-bottom: 48px;
+  }
+  .hero-title {
+    font-size: clamp(2.5rem, 12vw, 4.2rem);
+  }
+  .hero-sub {
+    font-size: 1rem;
+    margin: 18px 0 26px;
+  }
+
+  /* CTA buttons penuh lebar ke atas-bawah */
+  .hero-cta {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .hero-cta .btn {
+    width: 100%;
+  }
+
+  /* Contact buttons pun sama */
+  .contact-buttons {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  /* Services & work card padding sikit */
+  .service-card {
+    padding: 26px 22px;
+  }
+  .work-meta {
+    padding: 18px;
+  }
+
+  /* Section spacing phone */
+  .section {
+    padding: 64px 0;
+  }
+  .section-head {
+    margin-bottom: 28px;
+  }
+
+  /* Footer */
+  .footer {
+    padding: 56px 0 28px;
+  }
+  .footer-bottom {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 6px;
+  }
+
+  /* Ctrl keycap kecil sikit */
+  .keycap {
+    width: 72px;
+    height: 72px;
+    font-size: 1.1rem;
+    border-radius: 14px;
+  }
+}
+
+@media (max-width: 480px) {
+  .container {
+    padding: 0 20px;
+  }
+  .about-stats {
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+  }
+  .filter-bar {
+    gap: 8px;
+  }
+  .filter-btn {
+    font-size: 0.74rem;
+    padding: 7px 12px;
+  }
+}
